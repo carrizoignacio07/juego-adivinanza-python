@@ -1,3 +1,13 @@
-# Juego de adivinanza
+# Number Guessing Game
 
-Juego de adivinanza desarrollado en Python en el cual hay que adivinar un número del 1 al 100 en consola.
+A command-line number guessing game built with Python. The player must guess a randomly selected number between 1 and 100.
+
+## Run locally
+
+Make sure Python is installed, then run the project script:
+
+```bash
+python main.py
+```
+
+If the entry-point file has a different name, run that file instead.
